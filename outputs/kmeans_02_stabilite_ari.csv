@@ -1,0 +1,11 @@
+﻿espace,k,ari_moyen,ari_min,part_paires_ari_sup_0_9
+sans PCA (8 variables),3,0.827,0.515,64.444
+sans PCA (8 variables),4,0.75,0.471,53.333
+sans PCA (8 variables),5,0.99,0.98,100.0
+sans PCA (8 variables),6,0.721,0.576,8.889
+sans PCA (8 variables),7,0.673,0.459,15.556
+avec PCA (4 composantes),3,0.901,0.516,80.0
+avec PCA (4 composantes),4,0.803,0.46,64.444
+avec PCA (4 composantes),5,0.989,0.979,100.0
+avec PCA (4 composantes),6,0.801,0.622,37.778
+avec PCA (4 composantes),7,0.661,0.409,11.111

@@ -1,0 +1,7 @@
+﻿priorite,action,cible,nb_clients,ca_en_jeu,horizon,cout,part_ca_total_pct
+1,Relancer les champions « en retard » sur leur rythme,S1 en retard,213,1894415.7,immédiat (mois 1),faible,11.6
+2,Confier les comptes atypiques à un chargé de comptes,bruit DBSCAN,345,4531876.8,mois 1-2,moyen,27.7
+3,Réactiver les réguliers avant la haute saison,S2,1851,2386557.4,août-septembre,faible,14.6
+4,Parcours d'accueil et 2ᵉ achat,S4 à achat unique,508,199457.8,continu (automatisé),faible,1.2
+5,Diagnostic des annulations,S3,206,232039.7,trimestre 1,moyen,1.4
+6,Campagne unique de réactivation à bas coût,S5,1273,329922.5,avant la haute saison,très faible,2.0

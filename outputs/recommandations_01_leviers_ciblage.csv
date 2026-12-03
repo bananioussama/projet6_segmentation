@@ -1,0 +1,7 @@
+﻿segment,nom,nb_clients,en_retard,ca_en_retard,achat_unique,atypiques_dbscan,ca_atypiques
+1,Champions,1328.0,213.0,1894415.74,0.0,68.0,4181022.52
+2,Réguliers à risque,1851.0,708.0,836919.29,82.0,32.0,148707.65
+3,Clients à retours fréquents,206.0,82.0,100328.7,54.0,147.0,126577.19
+4,Nouveaux clients,1174.0,176.0,135225.69,508.0,47.0,61717.84
+5,Clients perdus,1273.0,155.0,53644.97,1017.0,51.0,13851.63
+Total,—,5832.0,1334.0,3020534.39,1661.0,345.0,4531876.83

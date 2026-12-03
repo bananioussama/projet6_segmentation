@@ -1,0 +1,9 @@
+﻿methode,taille_cellule,nb_clusters,bruit_pct,duree_s,nb_cellules,facteur_replication,points_par_cellule_max,ari_tous,ari_hors_bruit,accord_bruit_pct
+DBSCAN exact (scikit-learn) 3D,,4,5.9156,0.0683,1,1.0,5832,1.0,1.0,100.0
+DBSCAN distribué 3D,2·eps,4,5.9156,43.2076,727,8.0,1021,1.0,1.0,100.0
+DBSCAN distribué 3D,4·eps,4,5.9156,40.4118,142,3.3296,1976,1.0,1.0,100.0
+DBSCAN distribué 3D,8·eps,4,5.9156,34.2578,32,2.1886,2993,1.0,1.0,100.0
+DBSCAN exact (scikit-learn) 2D,,12,3.7551,0.0325,1,1.0,5832,1.0,1.0,100.0
+DBSCAN distribué 2D,2·eps,12,3.7551,42.5414,583,4.0,248,1.0,1.0,100.0
+DBSCAN distribué 2D,4·eps,12,3.7551,41.6349,170,2.2704,448,1.0,1.0,100.0
+DBSCAN distribué 2D,8·eps,12,3.7551,40.3669,53,1.6301,989,1.0,1.0,100.0

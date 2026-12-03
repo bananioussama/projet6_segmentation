@@ -1,0 +1,9 @@
+﻿anomalie,nb_lignes,dont_avec_customer_id
+Facture « A » (ajustement de créance douteuse),6,0
+Quantité ≤ 0 hors annulation,3393,0
+Annulation avec quantité > 0,1,0
+Prix = 0,6024,70
+Prix < 0,5,0
+Description manquante,4275,0
+Code ne commençant pas par 5 chiffres,5992,3673
+Doublons exacts (lignes identiques sur toutes les colonnes),11812,11676

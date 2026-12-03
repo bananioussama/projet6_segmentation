@@ -1,0 +1,4 @@
+﻿groupe,nb_clients,part_clients_pct,part_ca_pct,recency_med,frequency_med,monetary_med,panier_med,nb_produits_med,taux_annulation_moy,hors_ru_pct
+Bruit (atypiques),345,5.92,27.7,164.0,2.0,587.05,199.83,24.0,0.16,14.2
+Cluster principal,5465,93.71,72.09,94.0,3.0,846.55,277.22,45.0,0.01,8.44
+Micro-clusters,22,0.38,0.21,81.0,6.0,1356.64,221.25,27.5,0.19,13.64

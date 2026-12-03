@@ -1,0 +1,9 @@
+﻿variable,cos2_3_composantes,cos2_4_composantes
+Recency,0.732,0.738
+log_Frequency,0.88,0.955
+log_Monetary,0.957,0.972
+log_PanierMoyen,0.615,0.985
+log_NbProduits,0.73,0.734
+Anciennete,0.903,0.96
+log_DelaiMoyenAchats,0.737,0.744
+TauxAnnulation_w,0.646,0.993

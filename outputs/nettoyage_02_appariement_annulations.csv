@@ -1,0 +1,5 @@
+﻿TypeLigne,Apparie,nb_lignes,montant_abs,nb_clients
+annulation,False,11597,163514.0,2038
+annulation,True,5990,546476.0,1483
+vente,False,770606,16522106.0,5839
+vente,True,5990,546476.0,1483

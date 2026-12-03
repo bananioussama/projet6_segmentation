@@ -1,0 +1,9 @@
+﻿variable,moyenne_mu,ecart_type_sigma
+Recency,200.6293,208.4946
+log_Frequency,1.5467,0.807
+log_Monetary,6.7889,1.3753
+log_PanierMoyen,5.5923,0.7283
+log_NbProduits,3.7665,1.2074
+Anciennete,474.596,223.1641
+log_DelaiMoyenAchats,4.6717,1.0926
+TauxAnnulation_w,0.018,0.0453

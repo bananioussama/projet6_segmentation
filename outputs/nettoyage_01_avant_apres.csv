@@ -1,0 +1,8 @@
+﻿n,regle,lignes_avant,lignes_supprimees,lignes_apres,clients_apres,ca_ventes_apres,pct_lignes_initiales,pct_ca_conserve
+0,Fusion des deux feuilles (étape 2),1067371,22523,1044848,5942,20522680.0,2.11,100.0
+1,Suppression des lignes sans Customer ID,1044848,235287,809561,5942,17431551.0,22.04,84.94
+2,Suppression des factures « A » (ajustements comptables),809561,0,809561,5942,17431551.0,0.0,84.94
+3,"Suppression des codes non produits (services, frais...)",809561,3652,805909,5876,17124941.0,0.34,83.44
+4,Suppression des lignes à prix ≤ 0,805909,61,805848,5875,17124941.0,0.01,83.44
+5,Suppression des lignes au signe de quantité incohérent,805848,0,805848,5875,17124941.0,0.0,83.44
+6,Suppression des doublons exacts,805848,11665,794183,5875,17068583.0,1.09,83.17

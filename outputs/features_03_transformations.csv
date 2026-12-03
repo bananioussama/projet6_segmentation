@@ -1,0 +1,9 @@
+﻿variable_modele,variable_origine,transformation,asymetrie_brute,asymetrie_apres
+Recency,Recency,aucune,0.89,0.89
+log_Frequency,Frequency,log1p,11.97,1.0
+log_Monetary,Monetary,log1p,26.77,0.25
+log_PanierMoyen,PanierMoyen,log1p,16.59,-0.08
+log_NbProduits,NbProduits,log1p,6.18,-0.26
+Anciennete,Anciennete,aucune,-0.61,-0.61
+log_DelaiMoyenAchats,DelaiMoyenAchats,log1p,1.39,-0.23
+TauxAnnulation_w,TauxAnnulation,winsorisation p99,7.51,4.08

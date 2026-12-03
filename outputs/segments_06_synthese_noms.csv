@@ -1,0 +1,6 @@
+﻿segment,nom,nb_clients,part_clients_pct,ca_net_total,part_ca_pct,achat_unique_pct,hors_ru_pct,avec_annulation_pct,ca_moyen_par_client,indice_valeur
+1,Champions,1328,22.77,12588889.08,76.94,0.0,9.41,79.52,9479.59,3.38
+2,Réguliers à risque,1851,31.74,2386557.39,14.59,4.43,8.32,40.95,1289.33,0.46
+3,Clients à retours fréquents,206,3.53,232039.68,1.42,26.21,10.19,100.0,1126.41,0.4
+4,Nouveaux clients,1174,20.13,824139.64,5.04,43.27,11.84,21.21,701.99,0.25
+5,Clients perdus,1273,21.83,329922.49,2.02,79.89,5.81,10.45,259.17,0.09

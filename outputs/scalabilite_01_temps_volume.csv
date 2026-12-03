@@ -1,0 +1,6 @@
+﻿volume,n_points,kmeans_spark_s,kmeans_iterations,dbscan_distribue_s,dbscan_exact_sklearn_s,dbscan_nb_cellules,dbscan_points_par_cellule_max,dbscan_desequilibre_max_moy,dbscan_facteur_replication,dbscan_nb_clusters,dbscan_bruit_pct
+25 %,1456,2.354,10,47.581,0.013,102,476,10.149,3.286,2,14.08
+50 %,2914,6.768,43,52.99,0.04,123,968,12.386,3.299,1,9.025
+100 %,5832,2.49,13,57.778,0.073,142,1976,14.45,3.33,4,5.916
+×5,29160,8.377,58,50.67,0.857,143,9698,14.138,3.364,37,1.475
+×10,58320,4.782,30,51.415,2.586,150,18642,14.081,3.405,98,0.0
