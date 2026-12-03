@@ -1,0 +1,19 @@
+# Dépendances du projet 6 — versions figées pour la reproductibilité
+# PySpark 3.5.x : compatible Java 8/11/17 et Python 3.8–3.11
+pyspark==3.5.7
+# pandas < 2.3 et numpy < 2 : versions validées avec PySpark 3.5 (toPandas, applyInPandas)
+pandas==2.2.3
+numpy==1.26.4
+# pyarrow : obligatoire pour applyInPandas (DBSCAN distribué) et toPandas rapide
+pyarrow==16.1.0
+matplotlib==3.9.2
+seaborn==0.13.2
+scikit-learn==1.5.2
+scipy==1.13.1
+openpyxl==3.1.5
+# Environnement notebook
+jupyterlab==4.2.5
+ipykernel==6.29.5
+# Génération du rapport et de la présentation
+python-docx==1.1.2
+python-pptx==1.0.2

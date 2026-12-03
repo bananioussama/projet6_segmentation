@@ -1,0 +1,18 @@
+# Environnement Python (se recrée avec : python -m venv .venv puis pip install -r requirements.txt)
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Données brutes volumineuses ou en double (régénérées par src/conversion_donnees.py à partir du .xlsx)
+data/raw/online_retail_II.csv
+data/raw/*.zip
+
+# Fichiers techniques de Spark
+*.crc
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Fichiers temporaires (Office, notebooks vides de test)
+~$*
+notebooks/Untitled*.ipynb
